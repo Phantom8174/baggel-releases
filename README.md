@@ -57,7 +57,7 @@ Alles Weitere steht in [Alle Änderungen](CHANGELOG.md).
 <img src="assets/launcher-profile.webp" alt="Profile und Mods im Launcher" width="100%">
 
 - **Profile:** Jedes hat eigene Mods, Einstellungen und Welten und läuft mit Minecraft 1.21.10, 26.2, 26.3 oder 26.4.1.
-- **Mods von Modrinth:** Suchen, anklicken, fertig. Der Launcher wählt Versionen, die zusammenpassen, und lädt benötigte Mods mit. Gibt es eine Mod für deine Minecraft-Version noch nicht, ist sie ausgegraut und wird später von selbst geladen.
+- **Mods von Modrinth:** Suchen, anklicken, fertig. Der Launcher wählt Versionen, die zusammenpassen, und lädt benötigte Mods mit. Gibt es eine Mod für deine Minecraft-Version noch nicht, ist sie ausgeschaltet und geht später von selbst wieder an.
 - **Modpacks, Ressourcenpakete und Shader:** direkt im Launcher installieren und aktualisieren.
 - **Eigene Mods:** `.jar`-Datei einfach ins Fenster ziehen.
 - **Konsole:** Zeigt das Log und live Spielzeit, RAM und CPU des Spiels.

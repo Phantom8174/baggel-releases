@@ -24,6 +24,14 @@ Dateien zu jeder Version liegen unter [Releases](https://github.com/Phantom8174/
 
 ### 26. Dezember 2026
 
+#### [0.1.62](https://github.com/Phantom8174/baggel-releases/releases/tag/v0.1.62) · Unpassende Mods werden automatisch ausgeschaltet
+
+- Mods, die es für die Minecraft-Version deines Profils nicht gibt, sind jetzt immer aus und lassen sich nicht einschalten
+- Eigene .jar-Dateien für eine andere Minecraft-Version werden ebenfalls ausgeschaltet, statt den Spielstart zu verhindern
+- Was vorher an war, geht von selbst wieder an, sobald es eine passende Version gibt oder du die Minecraft-Version zurückstellst
+- Mit dem ✕ neben einer automatisch ausgeschalteten Mod bleibt sie dauerhaft aus
+- Auch das Mod-Menü im Spiel zeigt solche Mods als „Automatisch aus“
+
 #### [0.1.61](https://github.com/Phantom8174/baggel-releases/releases/tag/v0.1.61) · Mods ohne passende Version sind jetzt klar markiert
 
 - Neu: Wechselst du die Minecraft-Version, sind Mods, die es dafür noch nicht gibt, ausgegraut und stehen in einer eigenen Gruppe. Eingeschaltete lädt der Launcher von selbst, sobald es eine passende Version gibt.
