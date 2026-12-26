@@ -24,6 +24,14 @@ Dateien zu jeder Version liegen unter [Releases](https://github.com/Phantom8174/
 
 ### 26. Dezember 2026
 
+#### [0.1.63](https://github.com/Phantom8174/baggel-releases/releases/tag/v0.1.63) · Installer und Updates im Baggel-Design
+
+- Neu: Installer und Deinstallation sehen jetzt aus wie der Launcher. Beim Installieren füllt sich der Bagel, und es gibt nur noch eine Startseite mit Desktop-Verknüpfung und Ordnerwahl
+- Neu: Auch Updates laufen in diesem Fenster, danach startet der Launcher von selbst neu
+- Neu: Findet der Launcher ein Update, zeigt ein Fenster, was sich ändert. Mit „Später“ bleibt links nur ein kleiner Hinweis stehen
+- Neu: Klappt ein Update nicht, siehst du den Grund und kannst es gleich noch einmal versuchen
+- Beim Deinstallieren bleiben deine Profile und Welten auf dem PC
+
 #### [0.1.62](https://github.com/Phantom8174/baggel-releases/releases/tag/v0.1.62) · Unpassende Mods werden automatisch ausgeschaltet
 
 - Mods, die es für die Minecraft-Version deines Profils nicht gibt, sind jetzt immer aus und lassen sich nicht einschalten

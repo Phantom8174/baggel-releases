@@ -228,7 +228,7 @@ Dazu kommen im Baggel-Menü die Werkzeuge **Mods**, **Pakete & Shader**, **Taste
 
 ## Installieren
 
-1. **[Baggel-Launcher-Setup.exe herunterladen](https://github.com/Phantom8174/baggel-releases/releases/latest/download/Baggel-Launcher-Setup.exe)** und starten.
+1. **[Baggel-Launcher-Setup.exe herunterladen](https://github.com/Phantom8174/baggel-releases/releases/latest/download/Baggel-Launcher-Setup.exe)**, starten und auf **Installieren** klicken.
 2. Mit deinem Microsoft-Account anmelden oder einen Offline-Account anlegen.
 3. **Spielen** drücken. Minecraft, Java, Fabric und die Mods lädt der Launcher selbst.
 
@@ -246,13 +246,19 @@ Baggel hat keine Kampf-Cheats wie Aimbot oder Autoklicker. Manche Server verbiet
 <details>
 <summary><b>Wie bekomme ich Updates?</b></summary>
 <br>
-Der Launcher sucht beim Start nach einer neuen Version. Ein Klick installiert sie. Deine Profile, Welten und Einstellungen bleiben erhalten.
+Der Launcher sucht beim Start nach einer neuen Version und zeigt dir, was sich ändert. Ein Klick installiert sie, danach startet er neu. Mit „Später“ bleibt links ein kleiner Hinweis stehen. Deine Profile, Welten und Einstellungen bleiben erhalten.
 </details>
 
 <details>
 <summary><b>Welche Mods sind ab Werk dabei?</b></summary>
 <br>
 Das Profil „Standard“ enthält Sodium, EntityCulling und Mod Menu. Dazu kommen Entity Texture, Entity Model und Entity Sound Features, damit Ressourcenpakete mit OptiFine-Mobs funktionieren. Alles andere wählst du selbst.
+</details>
+
+<details>
+<summary><b>Wie deinstalliere ich Baggel?</b></summary>
+<br>
+In den Windows-Einstellungen unter „Installierte Apps“. Deine Profile und Welten bleiben dabei im Ordner <code>.baggel</code> in deinem Benutzerordner liegen.
 </details>
 
 <details>
