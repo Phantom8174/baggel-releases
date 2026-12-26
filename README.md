@@ -270,7 +270,7 @@ Alle Spieler mit Baggel Client. Minecraft-Capes, die deinem Account gehören, se
 <details>
 <summary><b>Gibt es Baggel auf Englisch?</b></summary>
 <br>
-Ja. Im Launcher unter Einstellungen → Sprache, im Spiel über <code>EN</code> oben im Baggel-Menü.
+Ja. Im Launcher unter Einstellungen → Sprache, im Spiel über <code>EN</code> oben im Baggel-Menü. Der Installer richtet sich nach Windows: Deutsch auf einem deutschen Windows, sonst Englisch.
 </details>
 
 <details>
