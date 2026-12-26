@@ -7,6 +7,7 @@ Dateien zu jeder Version liegen unter [Releases](https://github.com/Phantom8174/
 
 | Version | Neu | Kurz gesagt |
 |---|---|---|
+| [0.1.60](https://github.com/Phantom8174/baggel-releases/releases/tag/v0.1.60) | **Neue Minecraft-Versionen** | 1.21.10 und 26.4.1, dazu eine Konsole mit Live-Anzeige |
 | [0.1.57](https://github.com/Phantom8174/baggel-releases/releases/tag/v0.1.57) | **Lebendige Startseite** | Deine Figur schaut dem Mauszeiger nach, macht Emotes und schläft ein |
 | [0.1.56](https://github.com/Phantom8174/baggel-releases/releases/tag/v0.1.56) | **Absturz-Hilfe** | Grund, Lösung und „Automatisch beheben“ |
 | [0.1.54](https://github.com/Phantom8174/baggel-releases/releases/tag/v0.1.54) | **Neues Design** | Launcher und Spiel im Minecraft-Stil, der Umbau begann mit 0.1.52 |
@@ -20,6 +21,16 @@ Dateien zu jeder Version liegen unter [Releases](https://github.com/Phantom8174/
 | [0.1.8](https://github.com/Phantom8174/baggel-releases/releases/tag/v0.1.8) | **Mehrere Spiele** | Verschiedene Profile gleichzeitig spielen |
 
 ## Alle Versionen
+
+### 26. Dezember 2026
+
+#### [0.1.60](https://github.com/Phantom8174/baggel-releases/releases/tag/v0.1.60) · Neue Minecraft-Versionen: 1.21.10 und 26.4.1, Konsole mit Live-Anzeige
+
+- Neu: Baggel läuft jetzt auch mit Minecraft 1.21.10 und 26.4.1. Wähle die Version einfach beim Profil aus.
+- Neu: Die Konsole zeigt live Spielzeit, RAM und CPU und hat einen Knopf „Spiel beenden“
+- Bei 1.21.10 wirken neu installierte oder umgeschaltete Mods erst nach einem Neustart des Spiels
+- Bei 26.4.1 ordnest du Wegpunkte für Unterwelten auf Servern von Hand zu, weil die Server den Welt-Seed nicht mehr senden
+- Behoben: Der Schalter für den Nebel am Rand der Sichtweite hat nicht richtig funktioniert
 
 ### 25. Dezember 2026
 

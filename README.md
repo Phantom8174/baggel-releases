@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/Phantom8174/baggel-releases/releases/latest"><img alt="Neueste Version" src="https://img.shields.io/github/v/release/Phantom8174/baggel-releases?style=flat-square&label=Version&color=e69b56&labelColor=1c1815"></a>
-  <img alt="Minecraft 26.2 und 26.3" src="https://img.shields.io/badge/Minecraft-26.2%20%C2%B7%2026.3-e69b56?style=flat-square&labelColor=1c1815">
+  <img alt="Minecraft 1.21.10, 26.2, 26.3 und 26.4.1" src="https://img.shields.io/badge/Minecraft-1.21.10%20%C2%B7%2026.2%20%C2%B7%2026.3%20%C2%B7%2026.4.1-e69b56?style=flat-square&labelColor=1c1815">
   <img alt="Windows 10 und 11" src="https://img.shields.io/badge/Windows-10%20%C2%B7%2011-e69b56?style=flat-square&labelColor=1c1815">
   <img alt="Deutsch und Englisch" src="https://img.shields.io/badge/Sprache-Deutsch%20%C2%B7%20English-e69b56?style=flat-square&labelColor=1c1815">
 </p>
@@ -37,6 +37,8 @@
 
 | Neu | Was es dir bringt |
 |---|---|
+| **Vier Minecraft-Versionen** | Neu dabei sind 1.21.10 und 26.4.1, dazu wie bisher 26.2 und 26.3 |
+| **Konsole mit Live-Anzeige** | Spielzeit, RAM und CPU auf einen Blick, dazu ein Knopf „Spiel beenden“ |
 | **Neues Design** | Launcher und Spiel im selben Minecraft-Stil: eckige Flächen, Pixelschrift, klare Knöpfe |
 | **Lebendige Startseite** | Deine Figur bewegt sich, Wolken ziehen, und nachts leuchten Glühwürmchen |
 | **Absturz-Hilfe** | Der Launcher nennt Grund und Lösung und behebt vieles selbst |
@@ -54,10 +56,11 @@ Alles Weitere steht in [Alle Änderungen](CHANGELOG.md).
 
 <img src="assets/launcher-profile.webp" alt="Profile und Mods im Launcher" width="100%">
 
-- **Profile:** Jedes hat eigene Mods, Einstellungen und Welten und läuft mit Minecraft 26.2 oder 26.3.
+- **Profile:** Jedes hat eigene Mods, Einstellungen und Welten und läuft mit Minecraft 1.21.10, 26.2, 26.3 oder 26.4.1.
 - **Mods von Modrinth:** Suchen, anklicken, fertig. Der Launcher wählt Versionen, die zusammenpassen, und lädt benötigte Mods mit.
 - **Modpacks, Ressourcenpakete und Shader:** direkt im Launcher installieren und aktualisieren.
 - **Eigene Mods:** `.jar`-Datei einfach ins Fenster ziehen.
+- **Konsole:** Zeigt das Log und live Spielzeit, RAM und CPU des Spiels.
 - **Mehrere Spiele gleichzeitig:** Profil und Account wählen und eine weitere Instanz starten.
 
 ### Umziehen und reparieren
@@ -107,7 +110,7 @@ Die **rechte Umschalttaste** öffnet das Baggel-Menü.
 
 ### Mods ohne Neustart
 
-Viele Mods installierst und schaltest du mitten in der Welt, ohne das Spiel zu beenden. Braucht eine Mod doch einen Neustart, sagt Baggel dir vorher warum und bringt dich danach auf den Server oder in die Welt zurück.
+Viele Mods installierst und schaltest du mitten in der Welt, ohne das Spiel zu beenden. Braucht eine Mod doch einen Neustart, sagt Baggel dir vorher warum und bringt dich danach auf den Server oder in die Welt zurück. Mit Minecraft 1.21.10 geht das nur mit Neustart.
 
 ## Alle 56 Module
 
