@@ -24,6 +24,14 @@ Dateien zu jeder Version liegen unter [Releases](https://github.com/Phantom8174/
 
 ### 26. Dezember 2026
 
+#### [0.1.61](https://github.com/Phantom8174/baggel-releases/releases/tag/v0.1.61) · Mods ohne passende Version sind jetzt klar markiert
+
+- Neu: Wechselst du die Minecraft-Version, sind Mods, die es dafür noch nicht gibt, ausgegraut und stehen in einer eigenen Gruppe. Eingeschaltete lädt der Launcher von selbst, sobald es eine passende Version gibt.
+- Neu: Auch ausgeschaltete und empfohlene Mods zeigen, ob es sie für deine Version gibt, ebenso die Mod-Seiten und die Mod-Liste im Spiel
+- Neu: Der Launcher warnt dich, wenn eine eigene .jar-Datei für eine andere Minecraft-Version gebaut ist
+- Behoben: Ohne Internet galten beim Versionswechsel alle Mods als nicht verfügbar
+- Behoben: Nach „Updates suchen“ blieb eine Mod als nicht verfügbar markiert, obwohl es sie inzwischen gab
+
 #### [0.1.60](https://github.com/Phantom8174/baggel-releases/releases/tag/v0.1.60) · Neue Minecraft-Versionen: 1.21.10 und 26.4.1, Konsole mit Live-Anzeige
 
 - Neu: Baggel läuft jetzt auch mit Minecraft 1.21.10 und 26.4.1. Wähle die Version einfach beim Profil aus.
