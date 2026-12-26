@@ -24,6 +24,14 @@ Dateien zu jeder Version liegen unter [Releases](https://github.com/Phantom8174/
 
 ### 26. Dezember 2026
 
+#### [0.1.66](https://github.com/Phantom8174/baggel-releases/releases/tag/v0.1.66) · Versionswechsel und Konsole repariert
+
+- Behoben: Wer beim Starten die Minecraft-Version umgestellt hat, bekam die falschen Mods und das Spiel stürzte ab. Der Start behält jetzt seine Version, die neue gilt ab dem nächsten Start
+- Behoben: Läuft ein Profil noch mit einer anderen Version, kommt ein Hinweis statt eines Absturzes
+- Neu: Durcheinandergeratene Profile werden beim Start erkannt und repariert
+- Konsole: Anzeigen überlappen bei kleinem Fenster nicht mehr, und das Mitscrollen schaltet sich nicht mehr von selbst ab
+- Konsole: Sofortige Abstürze werden richtig angezeigt
+
 #### [0.1.65](https://github.com/Phantom8174/baggel-releases/releases/tag/v0.1.65) · Installer jetzt auch auf Englisch
 
 - Neu: Installer, Update-Fenster und Deinstallation gibt es auf Deutsch und Englisch. Auf einem deutschen Windows sind sie deutsch, bei allen anderen Sprachen englisch
