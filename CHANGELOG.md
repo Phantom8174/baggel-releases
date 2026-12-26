@@ -24,6 +24,12 @@ Dateien zu jeder Version liegen unter [Releases](https://github.com/Phantom8174/
 
 ### 26. Dezember 2026
 
+#### [0.1.64](https://github.com/Phantom8174/baggel-releases/releases/tag/v0.1.64) · Installer erkennt eine vorhandene Installation
+
+- Neu: Ist Baggel schon installiert, zeigt der Installer deine Version und bietet „Aktualisieren“ oder „Neu installieren“ an
+- Neu: Der Installer warnt dich, wenn du schon eine neuere Version hast
+- Eine gelöschte Desktop-Verknüpfung kommt beim erneuten Installieren nicht mehr ungefragt zurück
+
 #### [0.1.63](https://github.com/Phantom8174/baggel-releases/releases/tag/v0.1.63) · Installer und Updates im Baggel-Design
 
 - Neu: Installer und Deinstallation sehen jetzt aus wie der Launcher. Beim Installieren füllt sich der Bagel, und es gibt nur noch eine Startseite mit Desktop-Verknüpfung und Ordnerwahl
