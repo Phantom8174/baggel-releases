@@ -22,6 +22,14 @@ Dateien zu jeder Version liegen unter [Releases](https://github.com/Phantom8174/
 
 ## Alle Versionen
 
+### 27. Dezember 2026
+
+#### [0.1.67](https://github.com/Phantom8174/baggel-releases/releases/tag/v0.1.67) · Schnellerer Spielstart, sparsamerer Launcher
+
+- Minecraft startet schneller: Eine langsame Windows-Abfrage läuft jetzt im Hintergrund, statt den Start aufzuhalten
+- Der Launcher braucht weniger Leistung: Ist gerade niemand da, schläft die Figur ein und das Bild hält kurz danach an. Eine Mausbewegung weckt es sofort
+- Das HUD im Spiel wird schneller berechnet, besonders auf Servern mit Scoreboard
+
 ### 26. Dezember 2026
 
 #### [0.1.66](https://github.com/Phantom8174/baggel-releases/releases/tag/v0.1.66) · Versionswechsel und Konsole repariert
